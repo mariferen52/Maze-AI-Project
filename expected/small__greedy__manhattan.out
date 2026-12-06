@@ -1,0 +1,8 @@
+Algorithm: greedy
+Heuristic: manhattan
+Path: (0,0) (1,0) (2,0) (3,0) (4,0) (5,0) (5,1) (5,2) (4,2) (4,3) (4,4) (4,5) (4,6) (4,7) (5,7)
+Path length: 14
+Path cost: 27
+Expanded nodes: 16
+Max frontier size: 5
+Runtime (s): 0.0001

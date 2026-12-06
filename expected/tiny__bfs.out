@@ -1,0 +1,8 @@
+Algorithm: bfs
+Heuristic: none
+Path: (0,0) (0,1) (0,2) (0,3) (0,4)
+Path length: 4
+Path cost: 31
+Expanded nodes: 7
+Max frontier size: 2
+Runtime (s): 0.0000

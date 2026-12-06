@@ -1,0 +1,8 @@
+Algorithm: astar
+Heuristic: manhattan
+Path: (0,0) (1,0) (2,0) (2,1) (2,2) (2,3) (2,4) (1,4) (0,4)
+Path length: 8
+Path cost: 8
+Expanded nodes: 8
+Max frontier size: 2
+Runtime (s): 0.0000
