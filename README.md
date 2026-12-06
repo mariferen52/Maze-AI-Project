@@ -1,3 +1,12 @@
+## Academic Attribution
+
+This project was developed as an individual assignment for the CENG 466 Artificial Intelligence course at Çankaya University.
+
+The search algorithms, heuristic implementations, and custom maze (`my_maze.txt`) were developed by me.
+
+The original maze datasets, expected outputs, validation script (`check.py`), and initial documentation were provided by the course instructor.
+
+
 # CENG 466 Homework 1: provided files
 
 ```
