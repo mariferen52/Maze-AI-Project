@@ -37,7 +37,7 @@ Passing these cases is a good sign, but your program is graded on hidden mazes, 
 make sure it follows Sections 5 and 6 of the assignment, not just these files.
 There are no expected outputs for your `custom` heuristic.
 
-### Running the alorithms
+### Running the algorithms
 
 To run search.py alone, if you are using python 3.x.x, execute:
 
